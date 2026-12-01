@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-30T22:23:33.557Z",
+  "generatedAt": "2026-12-01T11:10:04.122Z",
   "status": {
     "latest_reset": {
       "id": "2125853628250599730",
@@ -20,12 +20,31 @@
         "sourceText": "Banked reset is online"
       }
     },
-    "scheduled_reset": null,
+    "scheduled_reset": {
+      "id": "2127647342405054646",
+      "status": "scheduled",
+      "reset_type": "regular",
+      "announced_at": "2026-12-01T06:13:50.000Z",
+      "scheduled_for": "2026-12-02T00:00:00.000Z",
+      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "source": {
+        "type": "x_post",
+        "author": "thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2127647342405054646"
+      },
+      "translationZh": "环球明天四点左右重置全球 地球回到了地球",
+      "translationMeta": {
+        "provider": "opus-mt-en-zh",
+        "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
+        "translatedAt": "2026-12-01T11:10:06.216Z",
+        "sourceText": "Global reset tomorrow around 4pm PST. We're so back"
+      }
+    },
     "active_watch": null,
     "stats": {
       "total": 74,
       "last_reset_at": "2026-11-26T07:26:16.000Z",
-      "days_since_last": 4.6,
+      "days_since_last": 5.2,
       "avg_interval_days": 6
     }
   },
@@ -1348,7 +1367,7 @@
     }
   ],
   "historyComplete": true,
-  "capturedAt": "2026-11-30T22:24:26.401Z",
+  "capturedAt": "2026-12-01T11:10:04.651Z",
   "source": {
     "name": "Codex Resets",
     "url": "https://codex-resets.com",
@@ -1356,6 +1375,6 @@
     "statusUrl": "https://codex-resets.com/api/v1/status",
     "historyUrl": "https://codex-resets.com/api/v1/resets?limit=100&order=desc"
   },
-  "historyGeneratedAt": "2026-11-30T22:20:08.344Z",
+  "historyGeneratedAt": "2026-12-01T11:10:04.126Z",
   "historyCursor": null
 }
