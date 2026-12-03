@@ -1,54 +1,71 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T11:10:04.122Z",
+  "generatedAt": "2026-12-03T11:46:19.230Z",
   "status": {
     "latest_reset": {
-      "id": "2125853628250599730",
-      "reset_type": "banked",
-      "announced_at": "2026-11-26T07:26:16.000Z",
-      "text": "Banked reset is online",
-      "source": {
-        "type": "x_post",
-        "author": "thsottiaux",
-        "url": "https://x.com/thsottiaux/status/2125853628250599730"
-      },
-      "translationZh": "银行重设已在线",
-      "translationMeta": {
-        "provider": "opus-mt-en-zh",
-        "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
-        "translatedAt": "2026-11-26T11:07:32.899Z",
-        "sourceText": "Banked reset is online"
-      }
-    },
-    "scheduled_reset": {
-      "id": "2127647342405054646",
-      "status": "scheduled",
+      "id": "2128395632465576043",
       "reset_type": "regular",
-      "announced_at": "2026-12-01T06:13:50.000Z",
-      "scheduled_for": "2026-12-02T00:00:00.000Z",
-      "text": "Global reset tomorrow around 4pm PST. We're so back",
+      "announced_at": "2026-12-03T07:47:17.000Z",
+      "text": "My dot just confirmed that the reset is done",
       "source": {
         "type": "x_post",
         "author": "thsottiaux",
-        "url": "https://x.com/thsottiaux/status/2127647342405054646"
+        "url": "https://x.com/thsottiaux/status/2128395632465576043"
       },
-      "translationZh": "环球明天四点左右重置全球 地球回到了地球",
+      "translationZh": "我的点刚刚确认重置完成",
       "translationMeta": {
         "provider": "opus-mt-en-zh",
         "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
-        "translatedAt": "2026-12-01T11:10:06.216Z",
-        "sourceText": "Global reset tomorrow around 4pm PST. We're so back"
+        "translatedAt": "2026-12-03T11:46:21.632Z",
+        "sourceText": "My dot just confirmed that the reset is done"
       }
     },
+    "scheduled_reset": null,
     "active_watch": null,
     "stats": {
-      "total": 74,
-      "last_reset_at": "2026-11-26T07:26:16.000Z",
-      "days_since_last": 5.2,
-      "avg_interval_days": 6
+      "total": 76,
+      "last_reset_at": "2026-12-03T07:47:17.000Z",
+      "days_since_last": 0.2,
+      "avg_interval_days": 5.9
     }
   },
   "records": [
+    {
+      "id": "2128395632465576043",
+      "reset_type": "regular",
+      "announced_at": "2026-12-03T07:47:17.000Z",
+      "text": "My dot just confirmed that the reset is done",
+      "source": {
+        "type": "x_post",
+        "author": "thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2128395632465576043"
+      },
+      "translationZh": "我的点刚刚确认重置完成",
+      "translationMeta": {
+        "provider": "opus-mt-en-zh",
+        "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
+        "translatedAt": "2026-12-03T11:46:21.632Z",
+        "sourceText": "My dot just confirmed that the reset is done"
+      }
+    },
+    {
+      "id": "2127987172976529572",
+      "reset_type": "regular",
+      "announced_at": "2026-12-02T04:44:12.000Z",
+      "text": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ",
+      "source": {
+        "type": "x_post",
+        "author": "thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2127987172976529572"
+      },
+      "translationZh": "传播需要一段时间,但都完成了。明天,我们又重置。我们只是说,通过爆炸物处理,它会重新恢复,而不是具体的时间给予一点灵活性。 https://t.co/YlY499vyGJ",
+      "translationMeta": {
+        "provider": "opus-mt-en-zh",
+        "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
+        "translatedAt": "2026-12-03T11:46:22.220Z",
+        "sourceText": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility. https://t.co/YlY499vyGJ"
+      }
+    },
     {
       "id": "2125853628250599730",
       "reset_type": "banked",
@@ -1367,7 +1384,7 @@
     }
   ],
   "historyComplete": true,
-  "capturedAt": "2026-12-01T11:10:04.651Z",
+  "capturedAt": "2026-12-03T11:46:19.951Z",
   "source": {
     "name": "Codex Resets",
     "url": "https://codex-resets.com",
@@ -1375,6 +1392,6 @@
     "statusUrl": "https://codex-resets.com/api/v1/status",
     "historyUrl": "https://codex-resets.com/api/v1/resets?limit=100&order=desc"
   },
-  "historyGeneratedAt": "2026-12-01T11:10:04.126Z",
+  "historyGeneratedAt": "2026-12-03T11:46:19.225Z",
   "historyCursor": null
 }
