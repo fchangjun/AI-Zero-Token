@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-27T15:44:26.502Z",
+  "generatedAt": "2026-12-27T20:11:55.724Z",
   "status": {
     "latest_reset": {
       "id": "2136995593327456383",
@@ -44,7 +44,7 @@
     "stats": {
       "total": 80,
       "last_reset_at": "2026-12-27T01:20:27.000Z",
-      "days_since_last": 0.6,
+      "days_since_last": 0.8,
       "avg_interval_days": 5.9
     }
   },
@@ -1475,7 +1475,7 @@
     }
   ],
   "historyComplete": true,
-  "capturedAt": "2026-12-27T15:44:46.414Z",
+  "capturedAt": "2026-12-27T20:12:45.859Z",
   "source": {
     "name": "Codex Resets",
     "url": "https://codex-resets.com",
@@ -1483,6 +1483,6 @@
     "statusUrl": "https://codex-resets.com/api/v1/status",
     "historyUrl": "https://codex-resets.com/api/v1/resets?limit=100&order=desc"
   },
-  "historyGeneratedAt": "2026-12-27T15:40:08.059Z",
+  "historyGeneratedAt": "2026-12-27T20:12:45.649Z",
   "historyCursor": null
 }
