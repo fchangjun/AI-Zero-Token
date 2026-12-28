@@ -1,54 +1,53 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T00:02:59.379Z",
+  "generatedAt": "2026-12-28T06:06:39.094Z",
   "status": {
     "latest_reset": {
-      "id": "2136995593327456383",
+      "id": "2137338978378641753",
       "reset_type": "regular",
-      "announced_at": "2026-12-27T01:20:27.000Z",
-      "text": "@YvonneL_YL Was stuck, got through",
+      "announced_at": "2026-12-28T00:04:56.000Z",
+      "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
       "source": {
         "type": "x_post",
         "author": "thsottiaux",
-        "url": "https://x.com/thsottiaux/status/2136995593327456383"
+        "url": "https://x.com/thsottiaux/status/2137338978378641753"
       },
-      "translationZh": "@YvonneL_YL 被卡卡住,通过",
+      "translationZh": "今日下午4点PST,有东西被按住, 全世界需要10到15分钟才能注意到。",
       "translationMeta": {
         "provider": "opus-mt-en-zh",
         "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
-        "translatedAt": "2026-12-27T01:53:12.324Z",
-        "sourceText": "@YvonneL_YL Was stuck, got through"
+        "translatedAt": "2026-12-28T06:07:13.763Z",
+        "sourceText": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice."
       }
     },
-    "scheduled_reset": {
-      "id": "2136995950824673692",
-      "status": "scheduled",
-      "reset_type": "regular",
-      "announced_at": "2026-12-27T01:21:52.000Z",
-      "scheduled_for": "2026-12-28T00:00:00.000Z",
-      "text": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr",
-      "source": {
-        "type": "x_post",
-        "author": "thsottiaux",
-        "url": "https://x.com/thsottiaux/status/2136995950824673692"
-      },
-      "translationZh": "加上重置卡住了一点,但现在结束了。 明天还有另外一个庆祝假日的。 4点前的土地。 https://t.co/kNRVie2zPr",
-      "translationMeta": {
-        "provider": "opus-mt-en-zh",
-        "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
-        "translatedAt": "2026-12-27T01:53:12.193Z",
-        "sourceText": "Plus reset got a bit stuck, but done now. Tomorrow there is another one to celebrate the holidays. Lands by 4pm PST. https://t.co/kNRVie2zPr"
-      }
-    },
+    "scheduled_reset": null,
     "active_watch": null,
     "stats": {
-      "total": 80,
-      "last_reset_at": "2026-12-27T01:20:27.000Z",
-      "days_since_last": 0.9,
-      "avg_interval_days": 5.9
+      "total": 81,
+      "last_reset_at": "2026-12-28T00:04:56.000Z",
+      "days_since_last": 0.3,
+      "avg_interval_days": 5.8
     }
   },
   "records": [
+    {
+      "id": "2137338978378641753",
+      "reset_type": "regular",
+      "announced_at": "2026-12-28T00:04:56.000Z",
+      "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "source": {
+        "type": "x_post",
+        "author": "thsottiaux",
+        "url": "https://x.com/thsottiaux/status/2137338978378641753"
+      },
+      "translationZh": "今日下午4点PST,有东西被按住, 全世界需要10到15分钟才能注意到。",
+      "translationMeta": {
+        "provider": "opus-mt-en-zh",
+        "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
+        "translatedAt": "2026-12-28T06:07:13.763Z",
+        "sourceText": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice."
+      }
+    },
     {
       "id": "2136995593327456383",
       "reset_type": "regular",
@@ -1475,7 +1474,7 @@
     }
   ],
   "historyComplete": true,
-  "capturedAt": "2026-12-28T00:03:10.635Z",
+  "capturedAt": "2026-12-28T06:07:11.952Z",
   "source": {
     "name": "Codex Resets",
     "url": "https://codex-resets.com",
@@ -1483,6 +1482,6 @@
     "statusUrl": "https://codex-resets.com/api/v1/status",
     "historyUrl": "https://codex-resets.com/api/v1/resets?limit=100&order=desc"
   },
-  "historyGeneratedAt": "2026-12-28T00:01:26.353Z",
+  "historyGeneratedAt": "2026-12-28T06:02:50.186Z",
   "historyCursor": null
 }
