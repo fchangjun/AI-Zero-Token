@@ -1,23 +1,22 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T07:44:41.789Z",
+  "generatedAt": "2026-12-29T16:00:01.663Z",
   "status": {
     "latest_reset": {
-      "id": "2137338978378641753",
+      "id": "observed-2137685978311720999",
       "reset_type": "regular",
-      "announced_at": "2026-12-28T00:04:56.000Z",
-      "text": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice.",
+      "announced_at": "2026-12-29T00:00:00.000Z",
+      "text": "Codex usage limits have been reset. Check your limits.",
       "source": {
-        "type": "x_post",
-        "author": "thsottiaux",
-        "url": "https://x.com/thsottiaux/status/2137338978378641753"
+        "type": "observed",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999"
       },
-      "translationZh": "今日下午4点PST,有东西被按住, 全世界需要10到15分钟才能注意到。",
+      "translationZh": "代码编码的使用限制已被重置。 请检查您的限制 。",
       "translationMeta": {
         "provider": "opus-mt-en-zh",
         "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
-        "translatedAt": "2026-12-28T06:07:13.763Z",
-        "sourceText": "At 4pm PST today, something was pressed. It takes 10-15 minutes for the world to notice."
+        "translatedAt": "2026-12-29T16:00:48.726Z",
+        "sourceText": "Codex usage limits have been reset. Check your limits."
       }
     },
     "scheduled_reset": {
@@ -42,13 +41,30 @@
     },
     "active_watch": null,
     "stats": {
-      "total": 81,
-      "last_reset_at": "2026-12-28T00:04:56.000Z",
-      "days_since_last": 1.3,
+      "total": 82,
+      "last_reset_at": "2026-12-29T00:00:00.000Z",
+      "days_since_last": 0.7,
       "avg_interval_days": 5.8
     }
   },
   "records": [
+    {
+      "id": "observed-2137685978311720999",
+      "reset_type": "regular",
+      "announced_at": "2026-12-29T00:00:00.000Z",
+      "text": "Codex usage limits have been reset. Check your limits.",
+      "source": {
+        "type": "observed",
+        "url": "https://x.com/thsottiaux/status/2137685978311720999"
+      },
+      "translationZh": "代码编码的使用限制已被重置。 请检查您的限制 。",
+      "translationMeta": {
+        "provider": "opus-mt-en-zh",
+        "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
+        "translatedAt": "2026-12-29T16:00:48.726Z",
+        "sourceText": "Codex usage limits have been reset. Check your limits."
+      }
+    },
     {
       "id": "2137338978378641753",
       "reset_type": "regular",
@@ -1493,7 +1509,7 @@
     }
   ],
   "historyComplete": true,
-  "capturedAt": "2026-12-29T07:45:38.715Z",
+  "capturedAt": "2026-12-29T16:00:46.874Z",
   "source": {
     "name": "Codex Resets",
     "url": "https://codex-resets.com",
@@ -1501,6 +1517,6 @@
     "statusUrl": "https://codex-resets.com/api/v1/status",
     "historyUrl": "https://codex-resets.com/api/v1/resets?limit=100&order=desc"
   },
-  "historyGeneratedAt": "2026-12-29T07:44:37.141Z",
+  "historyGeneratedAt": "2026-12-29T15:57:30.363Z",
   "historyCursor": null
 }
