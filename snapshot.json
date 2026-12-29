@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T00:46:16.315Z",
+  "generatedAt": "2026-12-29T07:44:41.789Z",
   "status": {
     "latest_reset": {
       "id": "2137338978378641753",
@@ -21,30 +21,30 @@
       }
     },
     "scheduled_reset": {
-      "id": "2137685978311720999",
+      "id": "2137714741552595054",
       "status": "scheduled",
       "reset_type": "regular",
-      "announced_at": "2026-12-28T23:03:48.000Z",
-      "scheduled_for": "2026-12-29T00:00:00.000Z",
-      "text": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy.",
+      "announced_at": "2026-12-29T00:58:05.000Z",
+      "scheduled_for": "2026-12-30T08:00:00.000Z",
+      "text": "@mgeorgi We will reset again tomorrow",
       "source": {
         "type": "x_post",
         "author": "thsottiaux",
-        "url": "https://x.com/thsottiaux/status/2137685978311720999"
+        "url": "https://x.com/thsottiaux/status/2137714741552595054"
       },
-      "translationZh": "我们考虑过运送间谍软件,但我们要坚持脚本 重装PST4点的重装",
+      "translationZh": "@mgeorgi 明天我们再重设明天",
       "translationMeta": {
         "provider": "opus-mt-en-zh",
         "modelRevision": "4dc37afc6deb160f4c9048260d48019ee497658e",
-        "translatedAt": "2026-12-29T00:47:06.371Z",
-        "sourceText": "We thought about shipping some spyware, but instead we're going to stick to the script and ship a reset by 4pm PST. Enjoy."
+        "translatedAt": "2026-12-29T07:45:40.322Z",
+        "sourceText": "@mgeorgi We will reset again tomorrow"
       }
     },
     "active_watch": null,
     "stats": {
       "total": 81,
       "last_reset_at": "2026-12-28T00:04:56.000Z",
-      "days_since_last": 1,
+      "days_since_last": 1.3,
       "avg_interval_days": 5.8
     }
   },
@@ -1493,7 +1493,7 @@
     }
   ],
   "historyComplete": true,
-  "capturedAt": "2026-12-29T00:47:04.535Z",
+  "capturedAt": "2026-12-29T07:45:38.715Z",
   "source": {
     "name": "Codex Resets",
     "url": "https://codex-resets.com",
@@ -1501,6 +1501,6 @@
     "statusUrl": "https://codex-resets.com/api/v1/status",
     "historyUrl": "https://codex-resets.com/api/v1/resets?limit=100&order=desc"
   },
-  "historyGeneratedAt": "2026-12-29T00:42:32.618Z",
+  "historyGeneratedAt": "2026-12-29T07:44:37.141Z",
   "historyCursor": null
 }
